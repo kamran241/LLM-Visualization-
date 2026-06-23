@@ -1,0 +1,22 @@
+.canvas {
+    width: 100%;
+    height: 100%;
+    background-color: #F9FAFB; /* Light Gray */
+    overflow: hidden;
+    // make sure pixels show up blocky
+    image-rendering: pixelated;
+}
+
+.reloadBtn {
+    @extend .btn;
+    position: absolute;
+    font-size: 80%;
+    color: #6B7280; /* Medium Gray */
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    
+    &:hover {
+        color: #374151; /* Dark Gray */
+    }
+}
